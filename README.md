@@ -3,7 +3,7 @@
 Implementación de un sistema que ejecuta 8 eventos asíncronos (simulados con `setTimeout`) y registra su latencia, comparando tres estilos distintos de manejo de asincronía en JavaScript: **Callbacks anidados**, **Promesas encadenadas (`.then`)** y **`async/await`**.
 
 ## Estructura del repositorio
-
+```
 ├── Paso1/
 │   ├── async.js         # Implementación con async/await
 │   ├── callback.js      # Implementación con callbacks anidados
@@ -11,7 +11,7 @@ Implementación de un sistema que ejecuta 8 eventos asíncronos (simulados con `
 │   └── promise.js       # Implementación con Promesas (.then encadenado)
 └── casoLimite/
     └── casoLimite.js    # Caso límite: carrera entre callback y Promesa
-
+```
 
 Cada archivo ejecuta 8 eventos con distintos tiempos de espera (delays), registra su `scheduledTime` (tiempo esperado) y `realTime` (tiempo real de resolución), y al finalizar llama a `Results()` para procesar el registro completo.
 
