@@ -1,6 +1,6 @@
 # Sistema de Registro de Eventos Asíncronos
 
-Implementación de un sistema que ejecuta 8 eventos asíncronos (simulados con `setTimeout`) y registra su latencia, comparando tres estilos distintos de manejo de asincronía en JavaScript: **Callbacks anidados**, **Promesas encadenadas (`.then`)** y **`async/await`**.
+Implementación de un sistema que ejecuta 8 eventos asíncronos (simulados con `setTimeout`) y registra su latencia, comparando tres estilos distintos de manejo de asincronía en JavaScript: **Callbacks anidados**, **Promesas encadenadas (`.then`)** y **async/await**.
 
 ## Estructura del repositorio
 ```
